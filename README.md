@@ -56,7 +56,23 @@ Aplikasi ini menggunakan arsitektur **Local-First Native Android**. Seluruh inte
 - **Android SDK:** Minimum SDK API 24 (Android 7.0 Nougat) hingga Target SDK API 35/36.
 - **Dependensi Utama:** `androidx.core:core-ktx`, `androidx.appcompat:appcompat`, `com.google.android.material:material`, `androidx.recyclerview:recyclerview`, dan `androidx.cardview:cardview`.
 - **Perangkat Uji:** Smartphone Android fisik (USB Debugging aktif) atau Android Emulator.
+## Konfigurasi Database
 
+1. Aplikasi ini menggunakan database lokal **SQLite** bawaan Android sehingga tidak memerlukan server database atau backend eksternal.
+2. Database `jadwal.db` (versi 2) beserta tabel `kegiatan` dibuat secara otomatis oleh kelas `DatabaseHelper.kt` saat aplikasi pertama kali dijalankan di perangkat.
+3. Skema struktur tabel SQL dan contoh data tersedia pada file `database/database.sql` sebagai dokumentasi database.
+
+## File APK
+
+File instalasi aplikasi Android (`JadwalKegiatanApp.apk`) dapat diunduh langsung melalui halaman **Releases** pada repositori ini:
+- Tautan Unduhan APK: `https://github.com`
+
+## Referensi
+
+- Dokumentasi Resmi Android Developers – *Schedule Alarms (`AlarmManager`)*: https://android.com
+- Dokumentasi Resmi Android Developers – *Save Data Using SQLite*: https://android.com
+- Dokumentasi Resmi Android Developers – *Create Dynamic Lists with RecyclerView*: https://android.com
+-
 ## Cara Menjalankan Aplikasi
 
 1. *Clone* atau unduh repositori ini ke komputer lokal:
