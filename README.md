@@ -79,4 +79,3 @@ File instalasi aplikasi Android (`JadwalKegiatanApp.apk`) dapat diunduh langsung
 - Dokumentasi Resmi Android Developers – *Schedule Alarms (`AlarmManager`)*: https://android.com
 - Dokumentasi Resmi Android Developers – *Save Data Using SQLite*: https://android.com
 - Dokumentasi Resmi Android Developers – *Create Dynamic Lists with RecyclerView*: https://android.com
--
