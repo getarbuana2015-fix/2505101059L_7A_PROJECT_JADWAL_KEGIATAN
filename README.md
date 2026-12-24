@@ -72,7 +72,7 @@ Aplikasi ini menggunakan arsitektur **Local-First Native Android**. Seluruh inte
 ## File APK
 
 File instalasi aplikasi Android (`JadwalKegiatanApp.apk`) dapat diunduh langsung melalui halaman **Releases** pada repositori ini:
-- Tautan Unduhan APK: `https://github.com`
+- Tautan Unduhan APK: `https://github.com/getarbuana2015-fix2505101059L_7A_PROJECT_JADWAL_KEGIATAN/releases'
 
 ## Referensi
 
